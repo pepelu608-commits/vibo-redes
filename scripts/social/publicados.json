@@ -10093,6 +10093,46 @@
       "video": "videos/V2 v2a-f76 - Cual es el hueso.mp4",
       "fecha": "2026-12-05T13:23:00.000Z",
       "estado": "perdido"
+    },
+    {
+      "clave": "2026-12-05|20:00|instagram|videos/V2 v2a-f76 - Cual es el hueso.mp4",
+      "red": "instagram",
+      "video": "videos/V2 v2a-f76 - Cual es el hueso.mp4",
+      "fecha": "2026-12-05T19:05:00.000Z",
+      "estado": "perdido"
+    },
+    {
+      "clave": "2026-12-05|20:00|x|videos/V2 v2a-f76 - Cual es el hueso.mp4",
+      "red": "x",
+      "video": "videos/V2 v2a-f76 - Cual es el hueso.mp4",
+      "fecha": "2026-12-05T19:30:00.000Z",
+      "estado": "perdido"
+    },
+    {
+      "clave": "2026-12-06|14:00|instagram|videos/V2 v2a-f91 - Quien fue el primer.mp4",
+      "red": "instagram",
+      "video": "videos/V2 v2a-f91 - Quien fue el primer.mp4",
+      "fecha": "2026-12-06T08:56:25.105Z",
+      "estado": "error",
+      "error": "buffer: Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+    },
+    {
+      "clave": "2026-12-06|14:00|x|videos/V2 v2a-f91 - Quien fue el primer.mp4",
+      "red": "x",
+      "video": "videos/V2 v2a-f91 - Quien fue el primer.mp4",
+      "fecha": "2026-12-06T13:19:00.000Z",
+      "estado": "ok",
+      "id": "6b15233b6f7991d6c52b10c4",
+      "lang": "es"
+    },
+    {
+      "clave": "2026-12-06|17:00|x|videos/V2 v2a-f99-en EN - What is the closest.mp4",
+      "red": "x",
+      "video": "videos/V2 v2a-f99-en EN - What is the closest.mp4",
+      "fecha": "2026-12-06T16:23:00.000Z",
+      "estado": "ok",
+      "id": "6b15233f8f3fff7d72d5a621",
+      "lang": "en"
     }
   ]
 }
