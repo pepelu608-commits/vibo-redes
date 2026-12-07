@@ -10174,6 +10174,32 @@
       "video": "videos/V2 v2b-f62-en EN - What is the highest.mp4",
       "fecha": "2026-12-06T21:55:00.000Z",
       "estado": "perdido"
+    },
+    {
+      "clave": "2026-12-07|14:00|instagram|videos/V2 v2b-f05 - Cual es el rio.mp4",
+      "red": "instagram",
+      "video": "videos/V2 v2b-f05 - Cual es el rio.mp4",
+      "fecha": "2026-12-07T08:44:19.575Z",
+      "estado": "error",
+      "error": "buffer: Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+    },
+    {
+      "clave": "2026-12-07|14:00|x|videos/V2 v2b-f05 - Cual es el rio.mp4",
+      "red": "x",
+      "video": "videos/V2 v2b-f05 - Cual es el rio.mp4",
+      "fecha": "2026-12-07T13:51:00.000Z",
+      "estado": "ok",
+      "id": "6b1671e6b8051195c879c665",
+      "lang": "es"
+    },
+    {
+      "clave": "2026-12-07|17:00|x|videos/V2 v2a-f54-en EN - Which gas is the.mp4",
+      "red": "x",
+      "video": "videos/V2 v2a-f54-en EN - Which gas is the.mp4",
+      "fecha": "2026-12-07T16:05:00.000Z",
+      "estado": "ok",
+      "id": "6b1671e9b8051195c879c857",
+      "lang": "en"
     }
   ]
 }
