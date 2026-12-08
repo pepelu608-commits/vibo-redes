@@ -10238,6 +10238,32 @@
       "estado": "ok",
       "id": "6b17bcc12e4578a54039422a",
       "lang": "es"
+    },
+    {
+      "clave": "2026-12-08|20:00|instagram|videos/V2 v2a-f59 - Cual es el oceano.mp4",
+      "red": "instagram",
+      "video": "videos/V2 v2a-f59 - Cual es el oceano.mp4",
+      "fecha": "2026-12-08T20:33:30.438Z",
+      "estado": "error",
+      "error": "buffer: Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+    },
+    {
+      "clave": "2026-12-08|20:00|x|videos/V2 v2a-f59 - Cual es el oceano.mp4",
+      "red": "x",
+      "video": "videos/V2 v2a-f59 - Cual es el oceano.mp4",
+      "fecha": "2026-12-08T19:42:00.000Z",
+      "estado": "ok",
+      "id": "6b18699ee0548dad558d8671",
+      "lang": "es"
+    },
+    {
+      "clave": "2026-12-08|23:00|x|videos/V2 v2a-f57-en EN - Roughly how many bones.mp4",
+      "red": "x",
+      "video": "videos/V2 v2a-f57-en EN - Roughly how many bones.mp4",
+      "fecha": "2026-12-08T22:58:00.000Z",
+      "estado": "ok",
+      "id": "6b1869a2e0548dad558d881b",
+      "lang": "en"
     }
   ]
 }
