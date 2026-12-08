@@ -10221,6 +10221,23 @@
       "video": "videos/V2 v2a-f77 - Que pais regalo la.mp4",
       "fecha": "2026-12-07T19:45:00.000Z",
       "estado": "perdido"
+    },
+    {
+      "clave": "2026-12-08|14:00|instagram|videos/V2 v2a-f46 - Cual es el desierto.mp4",
+      "red": "instagram",
+      "video": "videos/V2 v2a-f46 - Cual es el desierto.mp4",
+      "fecha": "2026-12-08T08:15:58.074Z",
+      "estado": "error",
+      "error": "buffer: Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+    },
+    {
+      "clave": "2026-12-08|14:00|x|videos/V2 v2a-f46 - Cual es el desierto.mp4",
+      "red": "x",
+      "video": "videos/V2 v2a-f46 - Cual es el desierto.mp4",
+      "fecha": "2026-12-08T13:58:00.000Z",
+      "estado": "ok",
+      "id": "6b17bcc12e4578a54039422a",
+      "lang": "es"
     }
   ]
 }
