@@ -10768,6 +10768,31 @@
       "fecha": "2026-12-18T06:41:02.902Z",
       "estado": "error",
       "error": "buffer: Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+    },
+    {
+      "clave": "2026-12-18|17:00|x|videos/V2 v2a-f50-en EN - What is the official.mp4",
+      "red": "x",
+      "video": "videos/V2 v2a-f50-en EN - What is the official.mp4",
+      "fecha": "2026-12-18T16:05:00.000Z",
+      "estado": "ok",
+      "id": "6b253bf33a6a73f3108d6847",
+      "lang": "en"
+    },
+    {
+      "clave": "2026-12-18|20:00|x|videos/V2 v2b-f28 - Cuantos corazones tiene un.mp4",
+      "red": "x",
+      "video": "videos/V2 v2b-f28 - Cuantos corazones tiene un.mp4",
+      "fecha": "2026-12-18T13:58:16.650Z",
+      "estado": "error",
+      "error": "buffer: Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+    },
+    {
+      "clave": "2026-12-18|20:00|instagram|videos/V2 v2b-f28 - Cuantos corazones tiene un.mp4",
+      "red": "instagram",
+      "video": "videos/V2 v2b-f28 - Cuantos corazones tiene un.mp4",
+      "fecha": "2026-12-18T13:58:21.695Z",
+      "estado": "error",
+      "error": "buffer: Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
     }
   ]
 }
