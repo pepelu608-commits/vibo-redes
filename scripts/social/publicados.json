@@ -10745,6 +10745,29 @@
       "video": "videos/V2 v2a-f93-en EN - What is the capital.mp4",
       "fecha": "2026-12-17T16:05:00.000Z",
       "estado": "perdido"
+    },
+    {
+      "clave": "2026-12-17|23:00|tiktok|videos/V2 v2a-f37-en EN - What is the smallest.mp4",
+      "red": "tiktok",
+      "video": "videos/V2 v2a-f37-en EN - What is the smallest.mp4",
+      "fecha": "2026-12-17T22:51:00.000Z",
+      "estado": "perdido"
+    },
+    {
+      "clave": "2026-12-18|14:00|instagram|videos/V2 v2b-n03 - Por que los flamencos.mp4",
+      "red": "instagram",
+      "video": "videos/V2 v2b-n03 - Por que los flamencos.mp4",
+      "fecha": "2026-12-18T06:40:59.754Z",
+      "estado": "error",
+      "error": "buffer: Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+    },
+    {
+      "clave": "2026-12-18|14:00|x|videos/V2 v2b-n03 - Por que los flamencos.mp4",
+      "red": "x",
+      "video": "videos/V2 v2b-n03 - Por que los flamencos.mp4",
+      "fecha": "2026-12-18T06:41:02.902Z",
+      "estado": "error",
+      "error": "buffer: Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
     }
   ]
 }
