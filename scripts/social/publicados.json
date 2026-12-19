@@ -10832,6 +10832,31 @@
       "fecha": "2026-12-19T08:04:38.379Z",
       "estado": "error",
       "error": "buffer: Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+    },
+    {
+      "clave": "2026-12-19|17:00|x|videos/V2 v2a-f59-en EN - Which is the smallest.mp4",
+      "red": "x",
+      "video": "videos/V2 v2a-f59-en EN - Which is the smallest.mp4",
+      "fecha": "2026-12-19T16:28:00.000Z",
+      "estado": "ok",
+      "id": "6b2691c47424fca923e30026",
+      "lang": "en"
+    },
+    {
+      "clave": "2026-12-19|20:00|x|videos/V2 v2b-f28 - Cuantos corazones tiene un.mp4",
+      "red": "x",
+      "video": "videos/V2 v2b-f28 - Cuantos corazones tiene un.mp4",
+      "fecha": "2026-12-19T14:16:42.037Z",
+      "estado": "error",
+      "error": "buffer: Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+    },
+    {
+      "clave": "2026-12-19|20:00|instagram|videos/V2 v2b-f28 - Cuantos corazones tiene un.mp4",
+      "red": "instagram",
+      "video": "videos/V2 v2b-f28 - Cuantos corazones tiene un.mp4",
+      "fecha": "2026-12-19T14:16:47.250Z",
+      "estado": "error",
+      "error": "buffer: Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
     }
   ]
 }
