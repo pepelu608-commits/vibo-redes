@@ -22,14 +22,61 @@ const INACTIVAS = new Set(["sin_partida_activa", "esperando_inicio"]);
 const MAX_MS = 25 * 60 * 1000;
 const inicio = Date.now();
 
-async function tick() {
+async function tick(limiteMs = 30_000) {
   const res = await fetch(`${APP_URL}/api/cron`, {
     method: "POST",
     headers: { authorization: `Bearer ${CRON_SECRET}` },
     // Un latido colgado no puede congelar el run entero (25 sep 2026).
-    signal: AbortSignal.timeout(30_000),
+    signal: AbortSignal.timeout(limiteMs),
   });
   return res.json();
+}
+
+/**
+ * SIN ESPERAR A UNA LLAMADA COLGADA (20 dic 2026, fundador: «arreglalo»). En la 011 el servidor estuvo unos 30 s sin
+ * contestar y el bucle rápido esperaba cada llamada hasta su límite de 30 s antes de lanzar la siguiente: la pregunta 5
+ * cerró 33 s tarde y la 7 abrió 21 s tarde. El ritmo normal no cambia (una llamada 1,5 s después de cada respuesta),
+ * pero si una llamada pasa de PACIENCIA_MS sin contestar sale otra sin esperarla (como mucho MAX_EN_VUELO a la vez,
+ * cada una con LIMITE_MS): la partida sigue en cuanto el servidor vuelve. Dos llamadas a la vez son seguras: cada paso
+ * del motor es un reclamo condicional («Dos latidos a la vez», CLAUDE.md). PACIENCIA_MS queda por encima de una
+ * llamada normal, que puede esperar hasta 2,5 s al segundo exacto de un paso (ESPERA_PASO_MS en clock.ts) más su trabajo.
+ */
+const PAUSA_MS = 1500;
+const PACIENCIA_MS = 4000;
+const MAX_EN_VUELO = 4;
+const LIMITE_MS = 10_000;
+
+async function bucleRapido() {
+  let enVuelo = 0;
+  let ultimaId = 0;
+  let ultimaSalida = 0;
+  let ultimaVuelta = Date.now(); // la primera llamada, 1,5 s después de la última de la guardia (como antes)
+  let terminada = false;
+  const lanzar = () => {
+    const id = ++ultimaId;
+    enVuelo++;
+    ultimaSalida = Date.now();
+    tick(LIMITE_MS)
+      .then((data) => {
+        if (INACTIVAS.has(data.accion)) terminada = true;
+        else console.log(new Date().toISOString(), data);
+      })
+      .catch((e) => console.error(new Date().toISOString(), "tick() falló:", e.message))
+      .finally(() => {
+        enVuelo--;
+        // Solo la llamada más reciente marca el ritmo: una vieja que vuelve tarde (o se corta a los 10 s) no lo mueve.
+        if (id === ultimaId) ultimaVuelta = Date.now();
+      });
+  };
+  while (!terminada && Date.now() - inicio < MAX_MS) {
+    await new Promise((r) => setTimeout(r, 100));
+    const ahora = Date.now();
+    const sinVolver = ultimaVuelta < ultimaSalida; // la última llamada aún no ha contestado
+    const toca = sinVolver ? ahora - ultimaSalida >= PACIENCIA_MS : ahora - ultimaVuelta >= PAUSA_MS;
+    if (toca && enVuelo < MAX_EN_VUELO) lanzar();
+  }
+  if (terminada) console.log("Partida terminada — saliendo.");
+  // Las llamadas que sigan en vuelo terminan solas (como mucho LIMITE_MS) antes de que acabe el proceso.
 }
 
 /**
@@ -112,15 +159,7 @@ async function main() {
     await calentar();
     console.log(new Date().toISOString(), data);
   }
-  while (Date.now() - inicio < MAX_MS) {
-    await new Promise((r) => setTimeout(r, 1500));
-    data = await tickConReintentos();
-    if (!INACTIVAS.has(data.accion)) console.log(new Date().toISOString(), data);
-    if (INACTIVAS.has(data.accion)) {
-      console.log("Partida terminada — saliendo.");
-      break;
-    }
-  }
+  await bucleRapido();
 }
 
 main().catch((e) => {
