@@ -10896,6 +10896,31 @@
       "fecha": "2026-12-20T06:25:21.590Z",
       "estado": "error",
       "error": "buffer: Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+    },
+    {
+      "clave": "2026-12-20|17:00|x|videos/V2 v2a-f97-en EN - What kind of animal.mp4",
+      "red": "x",
+      "video": "videos/V2 v2a-f97-en EN - What kind of animal.mp4",
+      "fecha": "2026-12-20T15:53:00.000Z",
+      "estado": "ok",
+      "id": "6b27d6fcc7a6e541bd3a152c",
+      "lang": "en"
+    },
+    {
+      "clave": "2026-12-20|20:00|instagram|videos/V2 v2a-f20 - Que animal es el.mp4",
+      "red": "instagram",
+      "video": "videos/V2 v2a-f20 - Que animal es el.mp4",
+      "fecha": "2026-12-20T13:24:15.733Z",
+      "estado": "error",
+      "error": "buffer: Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+    },
+    {
+      "clave": "2026-12-20|20:00|x|videos/V2 v2a-f20 - Que animal es el.mp4",
+      "red": "x",
+      "video": "videos/V2 v2a-f20 - Que animal es el.mp4",
+      "fecha": "2026-12-20T13:24:18.722Z",
+      "estado": "error",
+      "error": "buffer: Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
     }
   ]
 }
