@@ -25,12 +25,12 @@
       "gancho_en": "Don't answer until the timer ends",
       "ganchos": [
         "No contestes hasta que acabe el tiempo",
-        "Esta cae el sábado",
+        "Esta cae el domingo",
         "Rusia no es la respuesta"
       ],
       "ganchos_en": [
         "Don't answer until the timer ends",
-        "This one's in Saturday's game",
+        "This one's in Sunday's game",
         "Russia is not the answer"
       ]
     },
@@ -58,12 +58,12 @@
       "gancho_en": "My mum got it. I didn't.",
       "ganchos": [
         "Mi madre la acertó. Yo no.",
-        "Esta cae el sábado",
+        "Esta cae el domingo",
         "Nadie la sabe a la primera"
       ],
       "ganchos_en": [
         "My mum got it. I didn't.",
-        "This one's in Saturday's game",
+        "This one's in Sunday's game",
         "Nobody gets it first try"
       ]
     },
@@ -91,12 +91,12 @@
       "gancho_en": "If you hesitate, you've lost",
       "ganchos": [
         "Si dudas, ya has perdido",
-        "La más fácil del sábado",
+        "La más fácil del domingo",
         "Contesta sin pensar"
       ],
       "ganchos_en": [
         "If you hesitate, you've lost",
-        "The easiest one on Saturday",
+        "The easiest one on Sunday",
         "Answer without thinking"
       ]
     },
@@ -256,12 +256,12 @@
       "gancho_en": "Looks easy",
       "ganchos": [
         "Parece fácil",
-        "Esta cae el sábado",
+        "Esta cae el domingo",
         "No es Sídney"
       ],
       "ganchos_en": [
         "Looks easy",
-        "This one's in Saturday's game",
+        "This one's in Sunday's game",
         "It's not Sydney"
       ]
     },
@@ -300,7 +300,7 @@
     },
     {
       "id": "f10",
-      "gancho": "6 segundos. Igual que el sábado.",
+      "gancho": "Contrarreloj. Igual que el domingo.",
       "texto": "¿Cuántos años tiene un lustro?",
       "opciones": [
         "3",
@@ -319,14 +319,14 @@
         "15"
       ],
       "nota_en": "Five. A decade is ten.",
-      "gancho_en": "6 seconds. Same as Saturday.",
+      "gancho_en": "Against the clock. Same as Sunday.",
       "ganchos": [
-        "6 segundos. Igual que el sábado.",
+        "Contrarreloj. Igual que el domingo.",
         "Un lustro. Sin mirar.",
         "La de primaria que se olvida"
       ],
       "ganchos_en": [
-        "6 seconds. Same as Saturday.",
+        "Against the clock. Same as Sunday.",
         "A lustrum. No looking.",
         "The primary-school one you forgot"
       ]
@@ -366,7 +366,7 @@
     },
     {
       "id": "f12",
-      "gancho": "Mira bien. Tienes 6 segundos.",
+      "gancho": "Mira bien. El reloj corre.",
       "texto": "¿Qué país tiene la bandera verde, blanca y naranja, con el verde junto al mástil?",
       "opciones": [
         "Costa de Marfil",
@@ -385,14 +385,14 @@
         "Niger"
       ],
       "nota_en": "Ireland. Ivory Coast is the same one reversed.",
-      "gancho_en": "Look closely. 6 seconds.",
+      "gancho_en": "Look closely. The clock is running.",
       "ganchos": [
-        "Mira bien. Tienes 6 segundos.",
+        "Mira bien. El reloj corre.",
         "Verde, blanco, naranja",
         "Dos banderas casi iguales"
       ],
       "ganchos_en": [
-        "Look closely. 6 seconds.",
+        "Look closely. The clock is running.",
         "Green, white, orange",
         "Two nearly identical flags"
       ]
@@ -487,12 +487,12 @@
       "gancho_en": "Don't read the options. Answer.",
       "ganchos": [
         "No leas las opciones. Contesta.",
-        "La más fácil del sábado",
+        "La más fácil del domingo",
         "Si fallas esta, no juegues"
       ],
       "ganchos_en": [
         "Don't read the options. Answer.",
-        "The easiest one on Saturday",
+        "The easiest one on Sunday",
         "Miss this and don't bother playing"
       ]
     },
@@ -553,12 +553,12 @@
       "gancho_en": "Can you last longer than me?",
       "ganchos": [
         "¿Aguantas más que yo?",
-        "Esta cae el sábado",
+        "Esta cae el domingo",
         "Los músicos la saben"
       ],
       "ganchos_en": [
         "Can you last longer than me?",
-        "This one's in Saturday's game",
+        "This one's in Sunday's game",
         "Musicians know this one"
       ]
     },
@@ -606,7 +606,7 @@
         "2.400"
       ],
       "correcta": 1,
-      "nota": "1.440. 24 por 60. En 6 segundos no da tiempo.",
+      "nota": "1.440. 24 por 60. Con el reloj en marcha no da tiempo.",
       "enBanco": false,
       "texto_en": "How many minutes are in a day?",
       "opciones_en": [
@@ -615,7 +615,7 @@
         "1,640",
         "2,400"
       ],
-      "nota_en": "1,440. 24 times 60. Not in 6 seconds.",
+      "nota_en": "1,440. 24 times 60. Not with the clock running.",
       "gancho_en": "Looks easy. It isn't.",
       "ganchos": [
         "Parece fácil. No lo es.",
@@ -795,7 +795,7 @@
     },
     {
       "id": "f25",
-      "gancho": "Mira bien. Tienes 6 segundos.",
+      "gancho": "Mira bien. El reloj corre.",
       "texto": "¿Cuál es el metal más abundante en la corteza terrestre?",
       "opciones": [
         "Hierro",
@@ -814,14 +814,14 @@
         "Gold"
       ],
       "nota_en": "Aluminium. Iron wins for the whole planet, not the crust.",
-      "gancho_en": "Look closely. 6 seconds.",
+      "gancho_en": "Look closely. The clock is running.",
       "ganchos": [
-        "Mira bien. Tienes 6 segundos.",
+        "Mira bien. El reloj corre.",
         "No es el hierro",
         "Química de la ESO"
       ],
       "ganchos_en": [
-        "Look closely. 6 seconds.",
+        "Look closely. The clock is running.",
         "It's not iron",
         "Secondary-school chemistry"
       ]
@@ -829,7 +829,7 @@
     {
       "id": "f26",
       "gancho": "Mi madre la acertó. Yo no.",
-      "texto": "¿Cuántos dientes tiene un adulto (sin las muelas del juicio)?",
+      "texto": "¿Cuántos dientes tiene un adulto sin las del juicio?",
       "opciones": [
         "24",
         "28",
@@ -850,12 +850,12 @@
       "gancho_en": "My mum got it. I didn't.",
       "ganchos": [
         "Mi madre la acertó. Yo no.",
-        "Cuéntalos. 6 segundos.",
+        "Cuéntalos. Rápido.",
         "Sin las del juicio"
       ],
       "ganchos_en": [
         "My mum got it. I didn't.",
-        "Count them. 6 seconds.",
+        "Count them. Fast.",
         "Without wisdom teeth"
       ]
     },
@@ -928,24 +928,24 @@
     {
       "id": "f29",
       "gancho": "No contestes hasta que acabe el tiempo",
-      "texto": "¿Cuál es la ciudad más poblada del mundo?",
+      "texto": "Según la ONU, ¿cuál es la ciudad más poblada del mundo?",
       "opciones": [
         "Shanghái",
-        "Tokio",
+        "Yakarta",
         "Delhi",
         "Ciudad de México"
       ],
       "correcta": 1,
-      "nota": "Tokio, contando el área metropolitana: unos 37 millones.",
+      "nota": "Yakarta: casi 42 millones en 2025, contando su área metropolitana.",
       "enBanco": false,
-      "texto_en": "What is the most populated city in the world?",
+      "texto_en": "According to the UN, what is the most populated city in the world?",
       "opciones_en": [
         "Shanghai",
-        "Tokyo",
+        "Jakarta",
         "Delhi",
         "Mexico City"
       ],
-      "nota_en": "Tokyo, counting the metro area: about 37 million.",
+      "nota_en": "Jakarta: nearly 42 million in 2025, counting its metro area.",
       "gancho_en": "Don't answer until the timer ends",
       "ganchos": [
         "No contestes hasta que acabe el tiempo",
@@ -1086,19 +1086,19 @@
       "ganchos": [
         "Biología de instituto",
         "No es la tibia",
-        "Anatomía en 6 segundos"
+        "Anatomía contrarreloj"
       ],
       "ganchos_en": [
         "High-school biology",
         "It's not the tibia",
-        "Anatomy in 6 seconds"
+        "Anatomy against the clock"
       ],
       "tags": "#ciencia",
       "tags_en": "#science"
     },
     {
       "id": "f34",
-      "gancho": "Arte. 6 segundos.",
+      "gancho": "Arte. Contrarreloj.",
       "texto": "¿Quién pintó 'La noche estrellada'?",
       "opciones": [
         "Monet",
@@ -1117,14 +1117,14 @@
         "Dalí"
       ],
       "nota_en": "Van Gogh, in 1889, from an asylum.",
-      "gancho_en": "Art. 6 seconds.",
+      "gancho_en": "Art. Against the clock.",
       "ganchos": [
-        "Arte. 6 segundos.",
+        "Arte. Contrarreloj.",
         "Todos la han visto",
         "No es Monet"
       ],
       "ganchos_en": [
-        "Art. 6 seconds.",
+        "Art. Against the clock.",
         "Everyone's seen it",
         "It's not Monet"
       ],
@@ -1133,7 +1133,7 @@
     },
     {
       "id": "f35",
-      "gancho": "La más fácil del sábado",
+      "gancho": "La más fácil del domingo",
       "texto": "¿Cuál es el animal terrestre más grande?",
       "opciones": [
         "Rinoceronte",
@@ -1152,14 +1152,14 @@
         "Giraffe"
       ],
       "nota_en": "The African elephant. Up to 6 tonnes.",
-      "gancho_en": "The easiest one on Saturday",
+      "gancho_en": "The easiest one on Sunday",
       "ganchos": [
-        "La más fácil del sábado",
+        "La más fácil del domingo",
         "Terrestre. Ojo.",
         "Mi sobrino la sabe"
       ],
       "ganchos_en": [
-        "The easiest one on Saturday",
+        "The easiest one on Sunday",
         "On land. Careful.",
         "My nephew knows this"
       ],
@@ -1261,12 +1261,12 @@
       "ganchos": [
         "Si fallas esta, cierra la app",
         "La de calentar",
-        "Deporte. 6 segundos."
+        "Deporte. Contrarreloj."
       ],
       "ganchos_en": [
         "Miss this and close the app",
         "The warm-up",
-        "Sport. 6 seconds."
+        "Sport. Against the clock."
       ],
       "tags": "#deporte",
       "tags_en": "#sports"
@@ -1366,12 +1366,12 @@
       "ganchos": [
         "No es el yuan",
         "Se parecen a propósito",
-        "Economía en 6 segundos"
+        "Economía contrarreloj"
       ],
       "ganchos_en": [
         "It's not the yuan",
         "They sound alike on purpose",
-        "Economics in 6 seconds"
+        "Economics against the clock"
       ],
       "tags": "#geografia",
       "tags_en": "#geography"
@@ -1471,12 +1471,12 @@
       "ganchos": [
         "La señal de stop",
         "Contesta sin pensar",
-        "La más fácil del sábado"
+        "La más fácil del domingo"
       ],
       "ganchos_en": [
         "The stop sign",
         "Answer without thinking",
-        "The easiest one on Saturday"
+        "The easiest one on Sunday"
       ],
       "tags": "#matematicas",
       "tags_en": "#maths"
@@ -1505,12 +1505,12 @@
       "gancho_en": "Miss this and don't bother",
       "ganchos": [
         "Si fallas esta, no juegues",
-        "Turismo. 6 segundos.",
+        "Turismo. Contrarreloj.",
         "Pregunta 1"
       ],
       "ganchos_en": [
         "Miss this and don't bother",
-        "Tourism. 6 seconds.",
+        "Tourism. Against the clock.",
         "Question 1"
       ],
       "tags": "#geografia",
@@ -1553,7 +1553,7 @@
     },
     {
       "id": "f47",
-      "gancho": "Salud en 6 segundos",
+      "gancho": "Salud contrarreloj",
       "texto": "¿Qué vitamina produce la piel con el sol?",
       "opciones": [
         "A",
@@ -1572,14 +1572,14 @@
         "D"
       ],
       "nota_en": "Vitamin D.",
-      "gancho_en": "Health in 6 seconds",
+      "gancho_en": "Health against the clock",
       "ganchos": [
-        "Salud en 6 segundos",
+        "Salud contrarreloj",
         "No es la C",
         "Pregunta 4"
       ],
       "ganchos_en": [
-        "Health in 6 seconds",
+        "Health against the clock",
         "It's not C",
         "Question 4"
       ],
@@ -1610,12 +1610,12 @@
       "gancho_en": "Musicians know this one",
       "ganchos": [
         "Los músicos la saben",
-        "Cuéntalas. 6 segundos.",
+        "Cuéntalas. Rápido.",
         "No es 76"
       ],
       "ganchos_en": [
         "Musicians know this one",
-        "Count them. 6 seconds.",
+        "Count them. Fast.",
         "It's not 76"
       ],
       "tags": "#musica",
@@ -1716,12 +1716,12 @@
       "ganchos": [
         "Sin calculadora",
         "La que fallas por rápido",
-        "Matemáticas de 6 segundos"
+        "Matemáticas contrarreloj"
       ],
       "ganchos_en": [
         "No calculator",
         "The one you miss by rushing",
-        "6-second maths"
+        "Maths against the clock"
       ],
       "tags": "#matematicas",
       "tags_en": "#maths"
@@ -1764,7 +1764,7 @@
     {
       "id": "f53",
       "gancho": "La que enfada a medio mundo",
-      "texto": "¿Cuál es el río más largo del mundo según la medición tradicional?",
+      "texto": "¿Cuál es el río más largo según la medición clásica?",
       "opciones": [
         "Amazonas",
         "Nilo",
@@ -1774,7 +1774,7 @@
       "correcta": 1,
       "nota": "El Nilo, con unos 6.650 km. El Amazonas lleva más agua.",
       "enBanco": false,
-      "texto_en": "What is the longest river in the world by the traditional measure?",
+      "texto_en": "Which is the longest river by classic measurement?",
       "opciones_en": [
         "Amazon",
         "Nile",
@@ -1833,7 +1833,7 @@
     },
     {
       "id": "f55",
-      "gancho": "Historia. 6 segundos.",
+      "gancho": "Historia. Contrarreloj.",
       "texto": "¿En qué año empezó la Primera Guerra Mundial?",
       "opciones": [
         "1910",
@@ -1852,14 +1852,14 @@
         "1920"
       ],
       "nota_en": "1914.",
-      "gancho_en": "History. 6 seconds.",
+      "gancho_en": "History. Against the clock.",
       "ganchos": [
-        "Historia. 6 segundos.",
+        "Historia. Contrarreloj.",
         "No confundas con el final",
         "Pregunta 6"
       ],
       "ganchos_en": [
-        "History. 6 seconds.",
+        "History. Against the clock.",
         "Don't mix it up with the end",
         "Question 6"
       ],
@@ -2008,7 +2008,7 @@
     },
     {
       "id": "f60",
-      "gancho": "Literatura. 6 segundos.",
+      "gancho": "Literatura. Contrarreloj.",
       "texto": "¿Quién escribió 'Cien años de soledad'?",
       "opciones": [
         "Mario Vargas Llosa",
@@ -2027,14 +2027,14 @@
         "Jorge Luis Borges"
       ],
       "nota_en": "Gabriel García Márquez, 1967.",
-      "gancho_en": "Literature. 6 seconds.",
+      "gancho_en": "Literature. Against the clock.",
       "ganchos": [
-        "Literatura. 6 segundos.",
+        "Literatura. Contrarreloj.",
         "Macondo",
         "No es Vargas Llosa"
       ],
       "ganchos_en": [
-        "Literature. 6 seconds.",
+        "Literature. Against the clock.",
         "Macondo",
         "It's not Vargas Llosa"
       ],
@@ -2043,7 +2043,7 @@
     },
     {
       "id": "f61",
-      "gancho": "La más fácil del sábado",
+      "gancho": "La más fácil del domingo",
       "texto": "¿Cuántos grados tiene un ángulo recto?",
       "opciones": [
         "45",
@@ -2062,14 +2062,14 @@
         "180"
       ],
       "nota_en": "90.",
-      "gancho_en": "The easiest one on Saturday",
+      "gancho_en": "The easiest one on Sunday",
       "ganchos": [
-        "La más fácil del sábado",
+        "La más fácil del domingo",
         "Contesta sin pensar",
         "Pregunta 1"
       ],
       "ganchos_en": [
-        "The easiest one on Saturday",
+        "The easiest one on Sunday",
         "Answer without thinking",
         "Question 1"
       ],
@@ -2135,12 +2135,12 @@
       "gancho_en": "Miss this and close the app",
       "ganchos": [
         "Si fallas esta, cierra la app",
-        "Espacio. 6 segundos.",
+        "Espacio. Contrarreloj.",
         "La de calentar"
       ],
       "ganchos_en": [
         "Miss this and close the app",
-        "Space. 6 seconds.",
+        "Space. Against the clock.",
         "The warm-up"
       ],
       "tags": "#espacio",
@@ -2183,7 +2183,7 @@
     },
     {
       "id": "f65",
-      "gancho": "Turismo. 6 segundos.",
+      "gancho": "Turismo. Contrarreloj.",
       "texto": "¿En qué país está Machu Picchu?",
       "opciones": [
         "Bolivia",
@@ -2202,14 +2202,14 @@
         "Colombia"
       ],
       "nota_en": "Peru.",
-      "gancho_en": "Tourism. 6 seconds.",
+      "gancho_en": "Tourism. Against the clock.",
       "ganchos": [
-        "Turismo. 6 segundos.",
+        "Turismo. Contrarreloj.",
         "No es Bolivia",
         "Geografía fácil"
       ],
       "ganchos_en": [
-        "Tourism. 6 seconds.",
+        "Tourism. Against the clock.",
         "It's not Bolivia",
         "Easy geography"
       ],
@@ -2253,7 +2253,7 @@
     },
     {
       "id": "f67",
-      "gancho": "Animales. 6 segundos.",
+      "gancho": "Animales. Contrarreloj.",
       "texto": "¿Qué animal pone los huevos más grandes?",
       "opciones": [
         "Águila",
@@ -2272,14 +2272,14 @@
         "Emperor penguin"
       ],
       "nota_en": "The ostrich. Up to 1.5 kg.",
-      "gancho_en": "Animals. 6 seconds.",
+      "gancho_en": "Animals. Against the clock.",
       "ganchos": [
-        "Animales. 6 segundos.",
+        "Animales. Contrarreloj.",
         "Mi abuela la acertó",
         "Pregunta 3"
       ],
       "ganchos_en": [
-        "Animals. 6 seconds.",
+        "Animals. Against the clock.",
         "My grandma got it",
         "Question 3"
       ],
@@ -2310,13 +2310,13 @@
       "gancho_en": "Musicians know this one",
       "ganchos": [
         "Los músicos la saben",
-        "Cuéntalas. 6 segundos.",
-        "La más fácil del sábado"
+        "Cuéntalas. Rápido.",
+        "La más fácil del domingo"
       ],
       "ganchos_en": [
         "Musicians know this one",
-        "Count them. 6 seconds.",
-        "The easiest one on Saturday"
+        "Count them. Fast.",
+        "The easiest one on Sunday"
       ],
       "tags": "#musica",
       "tags_en": "#music"
@@ -2521,19 +2521,19 @@
       "ganchos": [
         "Esta la fallan los listos",
         "No es el 1",
-        "Matemáticas de 6 segundos"
+        "Matemáticas contrarreloj"
       ],
       "ganchos_en": [
         "The smart ones get this wrong",
         "It's not 1",
-        "6-second maths"
+        "Maths against the clock"
       ],
       "tags": "#matematicas",
       "tags_en": "#maths"
     },
     {
       "id": "f75",
-      "gancho": "Música clásica. 6 segundos.",
+      "gancho": "Música clásica. Contrarreloj.",
       "texto": "¿Qué compositor se quedó sordo?",
       "opciones": [
         "Mozart",
@@ -2552,14 +2552,14 @@
         "Chopin"
       ],
       "nota_en": "Beethoven. He wrote the Ninth almost unable to hear.",
-      "gancho_en": "Classical music. 6 seconds.",
+      "gancho_en": "Classical music. Against the clock.",
       "ganchos": [
-        "Música clásica. 6 segundos.",
+        "Música clásica. Contrarreloj.",
         "No es Mozart",
         "Pregunta 6"
       ],
       "ganchos_en": [
-        "Classical music. 6 seconds.",
+        "Classical music. Against the clock.",
         "It's not Mozart",
         "Question 6"
       ],
@@ -2590,12 +2590,12 @@
       "gancho_en": "It's in the ear",
       "ganchos": [
         "Está en el oído",
-        "Anatomía en 6 segundos",
+        "Anatomía contrarreloj",
         "La que cae la mitad"
       ],
       "ganchos_en": [
         "It's in the ear",
-        "Anatomy in 6 seconds",
+        "Anatomy against the clock",
         "Half of you will miss it"
       ],
       "tags": "#ciencia",
@@ -2638,7 +2638,7 @@
     },
     {
       "id": "f78",
-      "gancho": "Cuéntalos. 6 segundos.",
+      "gancho": "Cuéntalos. Rápido.",
       "texto": "¿Cuántos colores tiene el arcoíris según la lista clásica?",
       "opciones": [
         "5",
@@ -2657,14 +2657,14 @@
         "8"
       ],
       "nota_en": "Seven: red, orange, yellow, green, blue, indigo, violet.",
-      "gancho_en": "Count them. 6 seconds.",
+      "gancho_en": "Count them. Fast.",
       "ganchos": [
-        "Cuéntalos. 6 segundos.",
+        "Cuéntalos. Rápido.",
         "La de primaria que se olvida",
         "Pregunta 2"
       ],
       "ganchos_en": [
-        "Count them. 6 seconds.",
+        "Count them. Fast.",
         "The primary-school one you forgot",
         "Question 2"
       ],
@@ -2673,7 +2673,7 @@
     },
     {
       "id": "f79",
-      "gancho": "Animales. 6 segundos.",
+      "gancho": "Animales. Contrarreloj.",
       "texto": "¿Qué animal tiene el corazón más grande?",
       "opciones": [
         "Elefante",
@@ -2692,14 +2692,14 @@
         "Whale shark"
       ],
       "nota_en": "The blue whale. It weighs about as much as a small car.",
-      "gancho_en": "Animals. 6 seconds.",
+      "gancho_en": "Animals. Against the clock.",
       "ganchos": [
-        "Animales. 6 segundos.",
+        "Animales. Contrarreloj.",
         "No es el elefante",
         "Pregunta 5"
       ],
       "ganchos_en": [
-        "Animals. 6 seconds.",
+        "Animals. Against the clock.",
         "It's not the elephant",
         "Question 5"
       ],
@@ -2730,12 +2730,12 @@
       "gancho_en": "The primary-school one you forgot",
       "ganchos": [
         "La de primaria que se olvida",
-        "Historia. 6 segundos.",
+        "Historia. Contrarreloj.",
         "Si dudas, ya has perdido"
       ],
       "ganchos_en": [
         "The primary-school one you forgot",
-        "History. 6 seconds.",
+        "History. Against the clock.",
         "If you hesitate, you've lost"
       ],
       "tags": "#historia",
@@ -2905,12 +2905,12 @@
       "gancho_en": "Miss this and don't bother",
       "ganchos": [
         "Si fallas esta, no juegues",
-        "Turismo. 6 segundos.",
+        "Turismo. Contrarreloj.",
         "La de calentar"
       ],
       "ganchos_en": [
         "Miss this and don't bother",
-        "Tourism. 6 seconds.",
+        "Tourism. Against the clock.",
         "The warm-up"
       ],
       "tags": "#historia",
@@ -2975,12 +2975,12 @@
       "gancho_en": "Space. No thinking.",
       "ganchos": [
         "Espacio. Sin pensar.",
-        "La más fácil del sábado",
+        "La más fácil del domingo",
         "Pregunta 1"
       ],
       "ganchos_en": [
         "Space. No thinking.",
-        "The easiest one on Saturday",
+        "The easiest one on Sunday",
         "Question 1"
       ],
       "tags": "#espacio",
@@ -2989,7 +2989,7 @@
     {
       "id": "f88",
       "gancho": "Total, no nativos",
-      "texto": "¿Cuál es la lengua con más hablantes en total, nativos y no nativos?",
+      "texto": "¿Qué idioma hablan más personas en total?",
       "opciones": [
         "Español",
         "Chino mandarín",
@@ -3058,7 +3058,7 @@
     },
     {
       "id": "f90",
-      "gancho": "Geografía. 6 segundos.",
+      "gancho": "Geografía. Contrarreloj.",
       "texto": "¿Cuál es el punto más profundo de los océanos?",
       "opciones": [
         "Fosa de Java",
@@ -3077,14 +3077,14 @@
         "Tonga Trench"
       ],
       "nota_en": "The Mariana Trench, nearly 11 km.",
-      "gancho_en": "Geography. 6 seconds.",
+      "gancho_en": "Geography. Against the clock.",
       "ganchos": [
-        "Geografía. 6 segundos.",
+        "Geografía. Contrarreloj.",
         "Casi 11 kilómetros",
         "Pregunta 7"
       ],
       "ganchos_en": [
-        "Geography. 6 seconds.",
+        "Geography. Against the clock.",
         "Nearly 11 kilometres",
         "Question 7"
       ],
@@ -3115,12 +3115,12 @@
       "gancho_en": "It's not Armstrong",
       "ganchos": [
         "No es Armstrong",
-        "Historia. 6 segundos.",
+        "Historia. Contrarreloj.",
         "La que cae la mitad"
       ],
       "ganchos_en": [
         "It's not Armstrong",
-        "History. 6 seconds.",
+        "History. Against the clock.",
         "Half of you will miss it"
       ],
       "tags": "#historia",
@@ -3150,12 +3150,12 @@
       "gancho_en": "It's not an insect",
       "ganchos": [
         "No es un insecto",
-        "Cuéntalas. 6 segundos.",
+        "Cuéntalas. Rápido.",
         "Pregunta 2"
       ],
       "ganchos_en": [
         "It's not an insect",
-        "Count them. 6 seconds.",
+        "Count them. Fast.",
         "Question 2"
       ],
       "tags": "#animales",
@@ -3268,7 +3268,7 @@
     },
     {
       "id": "f96",
-      "gancho": "Matemáticas de 6 segundos",
+      "gancho": "Matemáticas contrarreloj",
       "texto": "¿Cuántos lados iguales tiene un triángulo isósceles?",
       "opciones": [
         "0",
@@ -3287,14 +3287,14 @@
         "4"
       ],
       "nota_en": "Two. An equilateral triangle has three.",
-      "gancho_en": "6-second maths",
+      "gancho_en": "Maths against the clock",
       "ganchos": [
-        "Matemáticas de 6 segundos",
+        "Matemáticas contrarreloj",
         "No es el equilátero",
         "La de primaria que se olvida"
       ],
       "ganchos_en": [
-        "6-second maths",
+        "Maths against the clock",
         "It's not the equilateral one",
         "The primary-school one you forgot"
       ],
@@ -3360,12 +3360,12 @@
       "gancho_en": "It's not Egypt",
       "ganchos": [
         "No es Egipto",
-        "Historia. 6 segundos.",
+        "Historia. Contrarreloj.",
         "Pregunta 6"
       ],
       "ganchos_en": [
         "It's not Egypt",
-        "History. 6 seconds.",
+        "History. Against the clock.",
         "Question 6"
       ],
       "tags": "#historia",
@@ -3748,7 +3748,7 @@
     {
       "id": "f110",
       "gancho": "Esto no te lo esperas",
-      "texto": "¿Cuántas veces más caliente que la superficie del Sol puede estar un rayo?",
+      "texto": "¿Cuánto más caliente que el Sol puede estar un rayo?",
       "opciones": [
         "Igual",
         "2 veces",
@@ -3810,7 +3810,7 @@
     {
       "id": "f112",
       "gancho": "El rey de la selva… o no",
-      "texto": "En una manada de leones, ¿quién hace la mayor parte de la caza?",
+      "texto": "¿Quién caza más en una manada de leones?",
       "opciones": [
         "Los machos",
         "Las hembras",
@@ -4015,7 +4015,7 @@
     {
       "id": "n09",
       "gancho": "",
-      "texto": "¿Cuál es la ciudad más antigua de españa?",
+      "texto": "¿Cuál es la ciudad más antigua de España?",
       "opciones": [
         "Toledo",
         "Cádiz",
@@ -4127,7 +4127,7 @@
     {
       "id": "n17",
       "gancho": "",
-      "texto": "¿En qué país está el único desierto de europa?",
+      "texto": "¿En qué país está el único desierto de Europa?",
       "opciones": [
         "Italia",
         "Grecia",
@@ -4135,7 +4135,7 @@
         "Portugal"
       ],
       "correcta": 2,
-      "nota": "Tabernas, en almería: allí se rodaron decenas de películas del oeste.",
+      "nota": "Tabernas, en Almería: allí se rodaron decenas de películas del Oeste.",
       "enBanco": false
     },
     {
