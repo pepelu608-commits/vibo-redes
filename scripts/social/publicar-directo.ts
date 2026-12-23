@@ -63,7 +63,7 @@
 import * as fs from "fs";
 import * as path from "path";
 import {
-  planificar, textoPara, fmtMadrid as fmt, RITMO, langDeVideo, REDES_BUFFER, type Red, type Fila, type Publicado, type Estado, URL_APP,
+  planificar, textoPara, fmtMadrid as fmt, partesMadrid, RITMO, langDeVideo, REDES_BUFFER, type Red, type Fila, type Publicado, type Estado, URL_APP,
 } from "../../src/lib/redes";
 
 const CARPETA = __dirname;
@@ -398,6 +398,31 @@ async function publicarBuffer(mp4: string, texto: string, red: Red, en: boolean,
   return d.createPost.post.id as string;
 }
 
+/**
+ * ¿Sobra este vídeo? (23 dic 2026) El tope de 2 al día por red (RITMO.TOPE_DIA; fundador, 10 dic: «se han subido demasiados
+ * vídeos», «igual en Instagram») solo contaba lo del robot, y el 22 dic metió un tercero en Instagram media hora después del
+ * vídeo del taller. Buffer tiene TODO lo de la cuenta: se mira lo de ese día (hora de Madrid), sin contar las historias (van
+ * sin texto), y se salta si ya está el tope o si hay otro a menos de 3 h. El robot queda de respaldo: con el día vacío publica
+ * como siempre y, si Buffer no contesta a esta pregunta, también.
+ */
+async function motivoSobra(red: Red, en: boolean, cuando: Date): Promise<string | null> {
+  const token = en || (red !== "instagram" && red !== "tiktok") ? undefined : tokensBufferPara(red, en)[0];
+  if (!token) return null;
+  try {
+    const org = (await graphqlBuffer(token, "{ account { organizations { id } } }")).account.organizations[0]?.id;
+    const canal = await canalBuffer(token, red);
+    const d = await graphqlBuffer(token, `{ posts(input:{organizationId:"${org}", filter:{status:[scheduled, sending, sent], channelIds:["${canal}"]}, sort:[{field:dueAt, direction:desc}]}, first: 40) { edges { node { dueAt text } } } }`);
+    const otros: Date[] = d.posts.edges.map((e: any) => e.node).filter((n: any) => n.dueAt && (n.text ?? "").trim()).map((n: any) => new Date(n.dueAt));
+    const delDia = otros.filter((f) => partesMadrid(f).dia === partesMadrid(cuando).dia).length;
+    if (delDia >= RITMO.TOPE_DIA[red]) return `ya hay ${delDia} vídeos ese día en ${red}`;
+    const cerca = otros.find((f) => Math.abs(f.getTime() - cuando.getTime()) < RITMO.GAP_MISMA_RED_MIN * 60000);
+    return cerca ? `hay otro vídeo en ${red} a menos de 3 h (${fmt(cerca)})` : null;
+  } catch (e: any) {
+    console.log(`  ⚠ no se pudo mirar lo que ya hay en ${red}: ${String(e.message ?? e).slice(0, 120)}`);
+    return null;
+  }
+}
+
 function tieneSecrets(red: Red, en = false) {
   if (REDES_BUFFER.includes(red) && tokensBufferPara(red, en).length && puedeSubir()) return true;
   const req: Partial<Record<Red, string[]>> = {
@@ -490,6 +515,13 @@ async function main() {
     // inglesas (0 seguidores; sirven de banco de pruebas la primera semana).
     if (process.env.SOCIAL_SOLO_EN === "true" && !en) { console.log("  · ensayo solo EN: se salta"); continue; }
     if (saltada(p.red, en)) { console.log("  · se salta (SOCIAL_SALTAR o YouTube: solo shorts nuevos)"); continue; }
+    const sobra = await motivoSobra(p.red, en, p.cuando);
+    if (sobra) {
+      console.log(`  · se salta: ${sobra}`);
+      // «perdido» = el hueco queda hecho y el vídeo vuelve a la lista para otro día (planificar).
+      if (apply) estado.publicados.push({ clave: p.clave, red: p.red, video: p.fila.video, fecha: p.cuando.toISOString(), estado: "perdido", error: sobra, lang: "es" });
+      continue;
+    }
     if (!apply) continue;
     if (!tieneSecrets(p.red, en)) { console.log("  · sin secrets de esta red: se salta (no cuenta como error)"); continue; }
     try {
