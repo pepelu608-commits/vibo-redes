@@ -18,7 +18,16 @@ if (!APP_URL || !CRON_SECRET) {
   process.exit(1);
 }
 
-const INACTIVAS = new Set(["sin_partida_activa", "esperando_inicio"]);
+const CERCA_MS = 45 * 60 * 1000;
+/** ¿Nada que hacer? «esperando_inicio» a menos de 45 min de empezar NO es nada que hacer: es la guardia. */
+const cerca = (d) => d.accion === "esperando_inicio" && (d.faltan_ms ?? Infinity) <= CERCA_MS;
+const inactiva = (d) => d.accion === "sin_partida_activa" || (d.accion === "esperando_inicio" && !cerca(d));
+/**
+ * UNA RESPUESTA RARA NO DESPIDE AL RELOJ (24 dic 2026). Si la base falla un instante, /api/cron contesta «sin_partida_activa»
+ * (o «tick_fallido»), y el reloj lo tomaba por «se acabó»: se iba y dejaba la partida en manos de los móviles. Pasaba con la
+ * partida en marcha y también en la guardia de antes de empezar. Ahora se va cuando se lo dicen SEGUIDAS seguidas.
+ */
+const SEGUIDAS = 3;
 const MAX_MS = 25 * 60 * 1000;
 const inicio = Date.now();
 
@@ -51,6 +60,7 @@ async function bucleRapido() {
   let ultimaId = 0;
   let ultimaSalida = 0;
   let ultimaVuelta = Date.now(); // la primera llamada, 1,5 s después de la última de la guardia (como antes)
+  let quietas = 0;
   let terminada = false;
   const lanzar = () => {
     const id = ++ultimaId;
@@ -58,7 +68,8 @@ async function bucleRapido() {
     ultimaSalida = Date.now();
     tick(LIMITE_MS)
       .then((data) => {
-        if (INACTIVAS.has(data.accion)) terminada = true;
+        quietas = inactiva(data) ? quietas + 1 : 0;
+        if (quietas >= SEGUIDAS) terminada = true;
         else console.log(new Date().toISOString(), data);
       })
       .catch((e) => console.error(new Date().toISOString(), "tick() falló:", e.message))
@@ -126,6 +137,10 @@ async function calentar() {
 
 async function main() {
   let data = await tickConReintentos();
+  if (data.accion === "sin_partida_activa") { // puede ser la base que ha fallado un instante: se pregunta otra vez antes de irse
+    await new Promise((r) => setTimeout(r, 3000));
+    data = await tickConReintentos();
+  }
   console.log(new Date().toISOString(), data);
 
   // 'esperando_inicio' significa que hay partida programada y aun no ha
@@ -140,18 +155,20 @@ async function main() {
   // esta a menos de 45 min, el run SE QUEDA de guardia (latido suave cada
   // 10 s) hasta que empiece; el tope de 25 min y la cola de concurrencia
   // garantizan el relevo sin huecos ni solapes.
-  const cercaDeEmpezar = data.accion === "esperando_inicio" && (data.faltan_ms ?? Infinity) <= 45 * 60 * 1000;
-  if (INACTIVAS.has(data.accion) && !cercaDeEmpezar) {
+  const cercaDeEmpezar = cerca(data);
+  if (inactiva(data)) {
     console.log("Sin partida activa — este run termina aquí.");
     return;
   }
   if (cercaDeEmpezar) {
     console.log(`Partida a ${Math.round((data.faltan_ms ?? 0) / 60000)} min: este run se queda de guardia.`);
-    let vueltas = 0;
+    let vueltas = 0, raras = 0;
     while (Date.now() - inicio < MAX_MS) {
       await new Promise((r) => setTimeout(r, 10_000));
       data = await tickConReintentos();
-      if (data.accion !== "esperando_inicio") break; // arrancó (o cambió algo): al bucle rápido
+      const rara = data.accion === "sin_partida_activa" || data.accion === "tick_fallido";
+      raras = rara ? raras + 1 : 0;
+      if (data.accion !== "esperando_inicio" && (!rara || raras >= SEGUIDAS)) break; // arrancó (o cambió algo): al bucle rápido
       // Las funciones se enfrían en pocos minutos: recalentar cada ~2 min
       // durante la guardia, para que a las 18:00:00 nadie pague el arranque.
       if (++vueltas % 12 === 0) await calentar();
