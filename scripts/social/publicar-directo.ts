@@ -313,9 +313,13 @@ const INGLES = process.env.SOCIAL_INGLES !== "false";
 // 0-61 visitas. SOCIAL_YT_EN_ROBOT=true lo vuelve a encender. X y TikTok en inglés siguen con el robot.
 const YOUTUBE_ES_ROBOT = process.env.SOCIAL_YT_ES_ROBOT === "true";
 const YOUTUBE_EN_ROBOT = process.env.SOCIAL_YT_EN_ROBOT === "true";
+// 25 dic 2026 (fundador): X deja de recibir estos vídeos: 1 visita cada uno, y pesan de 13 a 29 MB que Buffer se baja varias veces.
+// En X siguen saliendo los del taller (los mismos que TikTok). SOCIAL_X_ROBOT=true los vuelve a encender.
+const X_ROBOT = process.env.SOCIAL_X_ROBOT === "true";
 function saltada(red: Red, en: boolean): boolean {
   if (en && !INGLES) return true;
   if (red === "youtube" && !(en ? YOUTUBE_EN_ROBOT : YOUTUBE_ES_ROBOT)) return true;
+  if (red === "x" && !X_ROBOT) return true;
   const lista = (process.env.SOCIAL_SALTAR ?? "").split(",").map((r) => r.trim().toLowerCase()).filter(Boolean);
   return lista.includes(`${red}-${en ? "en" : "es"}`);
 }
